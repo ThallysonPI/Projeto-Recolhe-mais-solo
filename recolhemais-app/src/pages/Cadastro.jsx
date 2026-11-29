@@ -10,6 +10,7 @@ import "../styles/cadastro.css";
 
 function Cadastro() {
   return (
+    <div className="cadastro-page">
     <div className="container-principal">
       <div className="recolhe-mais">
         <Link to="/login">
@@ -102,6 +103,7 @@ function Cadastro() {
 
         <button type="submit">Cadastrar</button>
       </form>
+    </div>
     </div>
   );
 }
