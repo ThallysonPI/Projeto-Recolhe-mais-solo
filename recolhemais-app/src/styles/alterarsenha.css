@@ -1,0 +1,64 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+.alterar-senha-page {
+font-family: Arial, sans-serif;
+background-color:#0f172a;
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+width: 100%;
+}
+
+.alterar-senha-page .login-container {
+background-color: white;
+width: 350px;
+padding: 30px;
+border-radius: 12px;
+box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.alterar-senha-page h2 {
+text-align: center;
+margin-bottom: 25px;
+}
+
+.alterar-senha-page .input-group {
+margin-bottom: 18px;
+}
+
+.alterar-senha-page .input-group label {
+display: block;
+margin-bottom: 7px;
+}
+
+.alterar-senha-page .input-group input {
+width: 100%;
+padding: 12px;
+border: 1px solid #ccc;
+border-radius: 8px;
+}
+
+.alterar-senha-page button {
+width: 60%;
+display: block;
+margin: 0 auto;
+padding: 4%;
+background-color: #15803d;
+color: white;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+}
+
+.alterar-senha-page a {
+display: block;
+text-align: center;
+margin-top: 18px;
+color: #007bff;
+text-decoration: none;
+}

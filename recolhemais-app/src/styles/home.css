@@ -105,7 +105,7 @@ header .btn-contato button:hover {
 /*Estilo do hero-site */
 section.hero-site {
     height: 90vh;
-    background-image: url(../imagens/gari_sede_garagem.png);
+    background-image: url(src/assets/imagens/gari_sede_garagem.png);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
