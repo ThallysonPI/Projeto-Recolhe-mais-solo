@@ -1,14 +1,15 @@
-import '../styles/home.css';
-// Quando tiver a lógica pronta na sua pasta separada de JS, importe aqui:
-// import { initHomeScripts } from "../js/script";
 
-function Home() {
+
+import { Link } from "react-router-dom";
+import '../styles/home.css';
+
+  function Home() {
   return (
     <>
       <header id="header">
         <div className="interface">
           <section className="logo-UECI">
-            <img src="/imagens/Logo_vetor_Recolhe.png" alt="Logo-Recolhe-mais" />
+            <img src="src/assets/imagens/Logo_vetor_Recolhe.png" alt="Logo-Recolhe-mais" />
           </section>
 
           <section className="menu-desktop">
@@ -52,9 +53,9 @@ function Home() {
               <span> causado pelo descarte irregular do lixo. </span>
             </p>
 
-            <a href="./htmls/tela_login.html">
-              <button type="button">Comece por aqui!</button>
-            </a>
+            <Link to="/login">
+  <button type="button">Comece por aqui!</button>
+</Link>
           </div>
         </div>
       </section>
@@ -74,13 +75,13 @@ function Home() {
             </div>
 
             <div className="img-itens">
-              <img src="/imagens/vantagens_edit-1.png" alt="vantagem_1" />
+              <img src="src/assets/imagens/vantagens_edit-1.png" alt="vantagem_1" />
             </div>
           </article>
 
           <article className="itens-conteiner">
             <div className="img-itens">
-              <img src="/imagens/vantagens_edit-2.png" alt="vantagem_2" />
+              <img src="src/assets/imagens/vantagens_edit-2.png" alt="vantagem_2" />
             </div>
 
             <div className="txt-itens">
@@ -105,13 +106,13 @@ function Home() {
             </div>
 
             <div className="img-itens">
-              <img src="/imagens/vantagens_edit-3.png" alt="vantagem_3" />
+              <img src="src/assets/imagens/vantagens_edit-3.png" alt="vantagem_3" />
             </div>
           </article>
 
           <article className="itens-conteiner">
             <div className="img-itens">
-              <img src="/imagens/vantagens_edit-4.png" alt="vantagem_4" />
+              <img src="src/assets/imagens/vantagens_edit-4.png" alt="vantagem_4" />
             </div>
 
             <div className="txt-itens">
@@ -135,7 +136,7 @@ function Home() {
             </div>
 
             <div className="img-itens">
-              <img src="/imagens/vantagens_edit-5.png" alt="vantagem_5" />
+              <img src="src/assets/imagens/vantagens_edit-5.png" alt="vantagem_5" />
             </div>
           </article>
         </div>

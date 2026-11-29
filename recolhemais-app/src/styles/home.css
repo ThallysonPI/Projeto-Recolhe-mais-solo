@@ -207,7 +207,7 @@ section.contato_redes_social {
 }
 
 section.contato_redes_social .interface {
-    display: block; /* Mantém comportamento original no PC */
+    display: block;
 }
 
 .txt-ctt-rede_social, .icons-contato {
@@ -267,7 +267,6 @@ section.contato_redes_social .interface {
     color: #fff;
 }
 
-
 /* ===================================================
    MEDIA QUERIES (APENAS PARA DISPOSITIVOS MÓVEIS / CELULAR)
    =================================================== */
@@ -278,12 +277,11 @@ section.contato_redes_social .interface {
     }
 
     .btn-abrir-menu {
-        display: block; /* Aparece apenas no celular */
+        display: block;
     }
 
-    /* Menu mobile fica escondido por padrão e só aparece com a classe .abrir */
     header .menu-desktop {
-        display: none; 
+        display: none;
         position: absolute;
         top: 100%;
         left: 0;
@@ -294,7 +292,7 @@ section.contato_redes_social .interface {
     }
 
     header .menu-desktop.abrir {
-        display: block !important; /* Força aparecer quando acionado pelo JS */
+        display: block !important;
     }
 
     header .menu-desktop ul li {
@@ -308,13 +306,11 @@ section.contato_redes_social .interface {
         color: white;
     }
 
-    /* Hero ajustado para celular */
     .hero-site .txt-hero h1 {
         font-size: 2.5em;
         line-height: 50px;
     }
 
-    /* Vantagens no celular */
     .vantagens .itens-conteiner {
         flex-direction: column;
         text-align: center;
@@ -325,7 +321,6 @@ section.contato_redes_social .interface {
         flex-direction: column-reverse;
     }
 
-    /* Contato no celular */
     .txt-ctt-rede_social, .icons-contato {
         display: block;
         width: 100%;

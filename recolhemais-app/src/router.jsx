@@ -25,7 +25,7 @@ export default function Router() {
         <Route path="/calendario" element={<Calendario />} />
         <Route path="/perfil" element={<MeuPerfil />} />
         <Route path="/alterar-perfil" element={<AlterarPerfil />} />
-        <Route path="/alterar-senha" element={<AlterarSenha />} />
+        <Route path="/alteracao-senha" element={<AlterarSenha />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </BrowserRouter>
