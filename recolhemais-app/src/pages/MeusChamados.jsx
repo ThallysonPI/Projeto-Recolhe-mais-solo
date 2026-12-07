@@ -1,6 +1,6 @@
-import { Link } from "react-router-dom";
-import logoImg from "../assets/imagens/imag.png";
+
 import "../styles/meuschamados.css";
+import Sidebar from "../componentes/Sidebar.jsx";
 
 // Quando mover a lógica de listagem e detalhes para src/services/, importe aqui:
 // import { carregarMeusChamados } from "../services/meusChamadosService";
@@ -8,34 +8,7 @@ import "../styles/meuschamados.css";
 function MeusChamados() {
   return (
     <div className="desktop-shell">
-      <aside className="sidebar">
-        <div className="brand">
-          <img src={logoImg} alt="logo png do recolhe mais" />
-          <div>
-            <strong>RecolheMais</strong>
-            <span>Gestão de chamados</span>
-          </div>
-        </div>
-
-        <nav className="sidebar-menu">
-          <Link to="/chamados" className="menu-item">
-            <span>＋</span> Novo chamado
-          </Link>
-          <Link to="/meus-chamados" className="menu-item active">
-            <span>◷</span> Meus chamados
-          </Link>
-          <Link to="/mapa" className="menu-item">
-            <span>⌖</span> Mapa
-          </Link>
-          <Link to="/perfil" className="menu-item">
-            <span>♙</span> Meu perfil
-          </Link>
-          <Link to="/calendario" className="menu-item">
-            <span>▦</span> Calendário
-          </Link>
-        </nav>
-      </aside>
-
+      <Sidebar />
       <main className="main">
         <header className="topbar">
           <div>

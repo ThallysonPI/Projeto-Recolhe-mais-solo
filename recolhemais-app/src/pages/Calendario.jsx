@@ -8,6 +8,7 @@ import "../styles/calendario.css";
 function Calendario() {
   return (
     <>
+    <div className="calendario-page">
       <header className="topbar">
         <a className="brand" href="#" ariaLabel="UECÍ - Início">
           <span className="brand-mark">♻</span>
@@ -211,6 +212,7 @@ function Calendario() {
           </p>
         </form>
       </dialog>
+      </div>
     </>
   );
 }

@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
-import logoImg from "../assets/imagens/imag.png";
 import "../styles/perfil.css";
+import "../styles/sidebar.css";
+import Sidebar from "../componentes/Sidebar";
 
 // Quando mover o CSS para src/styles/, importe aqui:
 // import "../styles/perfil_style.css";
@@ -11,50 +12,9 @@ import "../styles/perfil.css";
 function Perfil() {
   return (
     <>
+    <div className="perfil-page">
       {/* MENU LATERAL */}
-      <aside className="sidebar">
-        {/* LOGO */}
-        <div className="logo-area">
-          <div className="logo-icon">
-            <img src={logoImg} alt="logo recolhe mais" />
-          </div>
-
-          <div className="logo-text">
-            <strong>RecolheMais</strong>
-            <span>Gestão de chamados</span>
-          </div>
-        </div>
-
-        {/* MENU */}
-        <nav className="menu">
-          <Link to="/chamados" className="menu-item">
-            <span className="icon">＋</span>
-            <span>Novo chamado</span>
-          </Link>
-
-          <Link to="/meus-chamados" className="menu-item">
-            <span className="icon">◷</span>
-            <span>Meus chamados</span>
-          </Link>
-
-          <Link to="/mapa" className="menu-item">
-            <span className="icon">⌖</span>
-            <span>Mapa</span>
-          </Link>
-
-          {/* ITEM ATIVO */}
-          <Link to="/perfil" className="menu-item active">
-            <span className="icon">♙</span>
-            <span>Meu perfil</span>
-          </Link>
-
-          <Link to="/calendario" className="menu-item">
-            <span className="icon">▦</span>
-            <span>Calendário</span>
-          </Link>
-        </nav>
-      </aside>
-
+      <Sidebar/>
       {/* CONTEÚDO PRINCIPAL */}
       <main className="main">
         {/* CABEÇALHO */}
@@ -175,7 +135,7 @@ function Perfil() {
 
                 <p>Mantenha sua conta protegida.</p>
 
-                <Link to="/alteracao-perfil">
+                <Link to="/alterar-perfil">
                   <button type="button" className="security-button">
                     🔒 Alterar informações do perfil
                   </button>
@@ -199,6 +159,7 @@ function Perfil() {
           </div>
         </section>
       </main>
+      </div>
     </>
   );
 }

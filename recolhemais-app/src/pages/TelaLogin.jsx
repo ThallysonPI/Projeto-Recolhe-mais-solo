@@ -35,7 +35,7 @@ function TelaLogin() {
             <label>
               <input type="checkbox" /> Lembrar de mim
             </label>
-            <Link to="/alteracao-senha">Esqueceu a senha?</Link>
+            <Link to="/esqueci-senha">Esqueceu a senha?</Link>
           </div>
 
           <button type="submit" className="btn-login">

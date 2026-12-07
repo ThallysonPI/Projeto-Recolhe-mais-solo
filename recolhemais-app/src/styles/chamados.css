@@ -6,7 +6,7 @@
 
 :root {
   --ui-scale: 1;
-  --green: #0d3b05;
+  --green: #0f3d1f;
   --green-2: #216b17;
   --bg: #f1f1f0;
   --card: #ffffff;
@@ -38,97 +38,6 @@ button {
   min-height: 100vh;
   display: flex;
 }
-
-/* MENU LATERAL */
-
-.sidebar {
-  position: fixed;
-  inset: 0 auto 0 0;
-  width: 245px;
-  padding: 18px 10px;
-  display: flex;
-  flex-direction: column;
-  background: var(--green);
-  color: var(--card);
-}
-
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 8px 10px 20px;
-}
-
-.brand-mark {
-  width: 42px;
-  height: 42px;
-  flex: 0 0 42px;
-  display: grid;
-  place-items: center;
-  border: 1px solid rgba(255,255,255,.65);
-  border-radius: 9px;
-  color: white;
-  font-size: 15px;
-  font-weight: bold;
-}
-
-.brand img.brand-logo {
-  width: 42px;
-  height: 42px;
-  flex: 0 0 42px;
-  display: block;
-  border-radius: 0;
-  background: transparent;
-  object-fit: contain;
-}
-
-.brand strong {
-  display: block;
-  font-size: 17px;
-  white-space: nowrap;
-}
-
-.brand span {
-  display: flex;
-  margin-top: 3px;
-  color: #d8e5d6;
-  font-size: 11px;
-}
-
-.sidebar-menu {
-  display: flex;
-  flex-direction: column;
-  gap: 7px;
-}
-
-.menu-item {
-  display: flex;
-  align-items: center;
-  gap: 13px;
-  min-height: 46px;
-  padding: 13px 14px;
-  border-radius: 9px;
-  color: #e9eee8;
-  text-decoration: none;
-  font-size: 14px;
-  white-space: nowrap;
-}
-
-.menu-item span {
-  width: 22px;
-  text-align: center;
-  font-size: 21px;
-}
-
-.menu-item:hover,
-.menu-item.active {
-  background: rgba(255,255,255,.14);
-  color: white;
-}
-
-
-
-
 /* CONTEÚDO */
 
 .main {
@@ -534,10 +443,7 @@ textarea {
   font-size: 13px;
 }
 
-.toast.show {
-  opacity: 1;
-  transform: translateY(0);
-}
+
 
 /* RESPONSIVIDADE */
 

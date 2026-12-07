@@ -1,39 +1,20 @@
 .alterar-perfil-page {
   min-height: 100vh;
+  padding: 24px;
   background: #e8e8e7;
   color: #171717;
   font-family: Arial, Helvetica, sans-serif;
 }
 
-.alterar-perfil-page .sidebar {
-  width: 245px;
+.alterar-perfil-page *,
+.alterar-perfil-page *::before,
+.alterar-perfil-page *::after {
+  box-sizing: border-box;
 }
 
-.alterar-perfil-page .brand {
-  min-height: 78px;
-  padding: 8px 10px 20px;
-  gap: 12px;
-  white-space: nowrap;
-}
-
-.alterar-perfil-page .brand strong {
-  font-size: 17px;
-}
-
-.alterar-perfil-page .brand span {
-  display: block;
-  margin-top: 3px;
-  color: #d8e5d6;
-  font-size: 11px;
-}
-
-.alterar-perfil-page .menu-item {
-  white-space: nowrap;
-}
-
-.alterar-perfil-page .topbar h1 {
-  font-size: 22px;
-  white-space: nowrap;
+.alterar-perfil-content {
+  width: min(100%, 760px);
+  margin: 0 auto;
 }
 
 .alterar-perfil-page .btn-back {
@@ -41,7 +22,7 @@
   flex: 0 0 auto;
   align-items: center;
   gap: 8px;
-  margin: 0;
+  margin: 0 0 16px;
   padding: 9px 13px;
   border: 1px solid #cbd0d5;
   border-radius: 8px;
@@ -57,14 +38,8 @@
   background: #f3f4f6;
 }
 
-.alterar-perfil-content {
-  display: flex;
-  justify-content: center;
-}
-
 .alterar-perfil-page .profile-container {
   width: 100%;
-  max-width: 760px;
   padding: 32px;
   border: 1px solid #dedede;
   border-radius: 13px;
@@ -72,9 +47,16 @@
   box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
 }
 
-.alterar-perfil-page .edit-profile-header {
+.alterar-perfil-page .profile-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   margin-bottom: 30px;
+  padding: 0;
+  position: static;
   text-align: center;
+  background: transparent;
+  z-index: auto;
 }
 
 .alterar-perfil-page .avatar-container {
@@ -98,7 +80,7 @@
   overflow: hidden;
   border: 3px solid #cbd0d5;
   border-radius: 50%;
-  background: #f3f4f6;
+  background: transparent;
   color: #6b7280;
   font-size: 42px;
 }
@@ -124,11 +106,11 @@
   background: #4b5563;
 }
 
-.alterar-perfil-page #avatar-file {
+.alterar-perfil-page #fileInput {
   display: none;
 }
 
-.alterar-perfil-page .edit-profile-header h2 {
+.alterar-perfil-page .profile-header h2 {
   margin: 0 0 4px;
   color: #171717;
   font-size: 25px;
@@ -215,26 +197,8 @@
 }
 
 @media (max-width: 1050px) {
-  .alterar-perfil-page .sidebar {
-    width: 210px;
-  }
-}
-
-@media (max-width: 760px) {
-  .alterar-perfil-page .sidebar {
-    width: 100%;
-  }
-
-  .alterar-perfil-page .brand {
-    padding-bottom: 15px;
-  }
-
-  .alterar-perfil-page .sidebar-menu {
-    overflow-x: auto;
-  }
-
-  .alterar-perfil-page .topbar h1 {
-    white-space: normal;
+  .alterar-perfil-page {
+    padding: 20px;
   }
 
   .alterar-perfil-page .profile-container {
@@ -243,6 +207,10 @@
 }
 
 @media (max-width: 600px) {
+  .alterar-perfil-page {
+    padding: 16px;
+  }
+
   .alterar-perfil-page .form-grid {
     grid-template-columns: minmax(0, 1fr);
   }

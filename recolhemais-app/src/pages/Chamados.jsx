@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
-import logoImg from "../assets/imagens/imag.png";
 import "../styles/chamados.css";
+import Sidebar from "../componentes/Sidebar.jsx";
 
 // Quando mover o CSS para src/styles/, importe aqui:
 // import "../styles/denuncia_style.css";
@@ -11,35 +11,9 @@ import "../styles/chamados.css";
 function Chamados() {
   return (
     <>
+    <div className="chamados-page">
       <div className="desktop-shell">
-        <aside className="sidebar">
-          <div className="brand">
-            <img src={logoImg} alt="logo png do recolhe mais" />
-            <div>
-              <strong>RecolheMais</strong>
-              <span>Gestão de chamados</span>
-            </div>
-          </div>
-
-          <nav className="sidebar-menu">
-            <Link to="/chamados" className="menu-item active">
-              <span>＋</span> Novo chamado
-            </Link>
-            <Link to="/meus-chamados" className="menu-item">
-              <span>◷</span> Meus chamados
-            </Link>
-            <Link to="/mapa" className="menu-item">
-              <span>⌖</span> Mapa
-            </Link>
-            <Link to="/perfil" className="menu-item">
-              <span>♙</span> Meu perfil
-            </Link>
-            <Link to="/calendario" className="menu-item">
-              <span>▦</span> Calendário
-            </Link>
-          </nav>
-        </aside>
-
+        <Sidebar/>
         <main className="main">
           <header className="topbar">
             <div>
@@ -202,9 +176,6 @@ function Chamados() {
           </section>
         </main>
       </div>
-
-      <div className="toast" id="toast">
-        Chamado enviado com sucesso!
       </div>
     </>
   );

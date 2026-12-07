@@ -6,6 +6,7 @@ import '../styles/home.css';
   function Home() {
   return (
     <>
+    <div className="home-page">
       <header id="header">
         <div className="interface">
           <section className="logo-UECI">
@@ -177,6 +178,7 @@ import '../styles/home.css';
           </article>
         </div>
       </section>
+      </div>
     </>
   );
 }

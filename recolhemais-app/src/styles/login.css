@@ -4,13 +4,13 @@
     box-sizing: border-box; /* Impede que paddings estourem o tamanho dos elementos */
 }
 
-/* Fundo azul */
+/* Fundo verde */
 .login-page {
     display: flex;
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background-color: #0f172a;
+    background-color: #0f3d1f;
     padding: 15px; /* Margem de segurança para o container não colar nas bordas no celular */
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }

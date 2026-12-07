@@ -1,18 +1,11 @@
 import { Link } from "react-router-dom";
-import "../styles/alterarsenha.css";
-
-// Quando mover o CSS para src/styles/, importe aqui:
-// import "../styles/alteracao_style.css";
-
-// Quando mover a lógica de alteração de senha para src/services/, importe aqui:
-// import { alterarSenha } from "../services/senhaService";
-
-function AlteracaoSenha() {
+function VerificarCodigo() {
   return (
+    <div className="alterar-senha-page">
     <div className="login-container">
-      <h2>Alterar senha</h2>
+      <h2>Verificar código</h2>
 
-      <form method="POST">
+      <form>
         <div className="input-group">
           <label htmlFor="nova-senha">Nova senha</label>
           <input
@@ -34,9 +27,10 @@ function AlteracaoSenha() {
         <button type="submit">Alterar senha</button>
       </form>
 
-      <Link to="/login">Voltar para o login</Link>
+      <Link to="/nova-senha">Voltar para o login</Link>
+    </div>
     </div>
   );
 }
 
-export default AlteracaoSenha;
+export default VerificarCodigo;
